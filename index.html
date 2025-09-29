@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS201</title>
+    <script src="basics.js"></script>
+  </head>
+  <body>
+    <p id="greeting"></p>
+    <script>
+      let greeting = "Hello, ";
+      let userName = prompt("Як вас звати?");
+      let message = greeting + userName + "!";
+      alert(message);
+      document.getElementById("greeting").textContent = message;
+    </script>
+  </body>
+</html>
